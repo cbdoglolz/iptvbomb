@@ -1,0 +1,57 @@
+{
+  "epg_urls": [
+    "https://epg.112114.xyz/pp.xml",
+    "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+    "http://epg.51zmt.top:8000/e.xml.gz"
+  ],
+  "sources": [
+    {
+      "id": "suxuang_ipv4",
+      "name": "suxuang/myIPTV IPv4",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "priority": 100
+    },
+    {
+      "id": "guovin_ipv4",
+      "name": "Guovin/iptv-api IPv4",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "priority": 95
+    },
+    {
+      "id": "kimentanm_aptv",
+      "name": "Kimentanm/aptv",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "priority": 92
+    },
+    {
+      "id": "yuechan_live",
+      "name": "YueChan/Live IPTV",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "priority": 88
+    },
+    {
+      "id": "fanmingming_ipv6",
+      "name": "fanmingming/live IPv6",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "priority": 85
+    },
+    {
+      "id": "suxuang_ipv6",
+      "name": "suxuang/myIPTV IPv6",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u",
+      "priority": 82
+    },
+    {
+      "id": "guovin_all",
+      "name": "Guovin/iptv-api All",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "priority": 80
+    },
+    {
+      "id": "iptv_org_cn",
+      "name": "iptv-org China",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "priority": 75
+    }
+  ]
+}

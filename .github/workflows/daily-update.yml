@@ -1,0 +1,46 @@
+name: Daily IPTV Aggregate & Verify
+
+on:
+  schedule:
+    # Run daily at 04:00 Beijing Time (20:00 UTC)
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg/ffprobe for video+audio stream validation
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Aggregate, deduplicate, verify streams and notify on major changes
+        env:
+          WECHAT_WEBHOOK_URL: ${{ secrets.WECHAT_WEBHOOK_URL }}
+        run: |
+          python3 scripts/build_iptv.py --verify --max-per-channel 8 --workers 24
+
+      - name: Commit updated playlists if changed
+        run: |
+          git config user.name "iptvbomb-bot"
+          git config user.email "iptvbomb-bot@users.noreply.github.com"
+          git add dist/
+          if git diff --cached --quiet; then
+            echo "No playlist changes to commit."
+          else
+            git commit -m "chore(iptv): daily verified playlist update ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
