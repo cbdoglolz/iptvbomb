@@ -358,6 +358,21 @@ def main():
             if v4:
                 grouped_ipv4[grp][ch_name] = v4
             grouped_all[grp][ch_name] = ranked[:args.max_per_channel]
+
+        # Domestic China ISP fallback: US GitHub Actions runners cannot reach domestic-only
+        # regional streams (especially 上海新闻综合 / 第一财经 / 五星体育 / 上海都市 / 纪实人文).
+        # Preserve top-priority IPv4 candidates when overseas ffprobe yields 0 for CORE_CHANNELS or 上海 group.
+        domestic_fallbacks = []
+        for (grp, ch_name), items in by_channel.items():
+            if (ch_name in CORE_CHANNELS or grp == "上海") and ch_name not in grouped_ipv4[grp]:
+                v4_cand = [dict(x, domestic_fallback=True) for x in items if not x["ipv6"]][:4]
+                if v4_cand:
+                    grouped_ipv4[grp][ch_name] = v4_cand
+                    domestic_fallbacks.append(f"{ch_name}({len(v4_cand)})")
+                    if ch_name not in grouped_all[grp]:
+                        grouped_all[grp][ch_name] = v4_cand
+        if domestic_fallbacks:
+            print(f"[FALLBACK] Domestic-ISP preserved ({len(domestic_fallbacks)}): " + ", ".join(domestic_fallbacks))
     else:
         for (grp, ch_name), items in by_channel.items():
             v4 = [x for x in items if not x["ipv6"]][:args.max_per_channel]
@@ -385,6 +400,7 @@ def main():
         "all_channels": sum(len(m) for m in grouped_all.values()),
         "all_routes": sum(len(v) for m in grouped_all.values() for v in m.values()),
         "core_status": core_status,
+        "domestic_fallback_channels": domestic_fallbacks if args.verify else [],
     }
     STATS_FILE.write_text(json.dumps(new_stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("[STATS]", json.dumps(new_stats, ensure_ascii=False))
