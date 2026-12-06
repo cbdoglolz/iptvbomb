@@ -43,4 +43,7 @@ jobs:
           else
             git commit -m "chore(iptv): daily verified playlist update ($(date -u +'%Y-%m-%d'))"
             git push
+            curl -fsS "https://purge.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u" || true
+            curl -fsS "https://purge.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-all.m3u" || true
+            curl -fsS "https://purge.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/stats.json" || true
           fi
