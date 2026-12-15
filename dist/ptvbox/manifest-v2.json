@@ -1,0 +1,540 @@
+{
+  "schema": 2,
+  "version": 1,
+  "revision": "b28733ea47cad43371a259ed063d96ebed2ec901f58c8a561a6ad06231354374",
+  "generatedAt": "2026-12-15T14:09:19Z",
+  "minClient": "1.2.0",
+  "domains": [
+    {
+      "id": "metadata",
+      "label": "影视资料",
+      "entries": [
+        {
+          "id": "tmdb_api",
+          "label": "TMDB API",
+          "primary": "https://api.themoviedb.org/3",
+          "activeUrl": "https://api.themoviedb.org/3",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 401 reachable"
+        },
+        {
+          "id": "tmdb_image",
+          "label": "TMDB 图片",
+          "primary": "https://image.tmdb.org/t/p",
+          "activeUrl": "https://image.tmdb.org/t/p",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 404"
+        },
+        {
+          "id": "douban_rexxar",
+          "label": "豆瓣 Rexxar",
+          "primary": "https://m.douban.com/rexxar/api/v2",
+          "activeUrl": "https://m.douban.com/rexxar/api/v2",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 400"
+        },
+        {
+          "id": "imdb_suggest",
+          "label": "IMDb Suggest",
+          "primary": "https://v3.sg.media-imdb.com",
+          "activeUrl": "https://v3.sg.media-imdb.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "cinemeta",
+          "label": "Cinemeta",
+          "primary": "https://v3-cinemeta.strem.io",
+          "activeUrl": "https://v3-cinemeta.strem.io",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "bangumi_api",
+          "label": "Bangumi API",
+          "primary": "https://api.bgm.tv",
+          "activeUrl": "https://api.bgm.tv",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "anilist_graphql",
+          "label": "AniList GraphQL",
+          "primary": "https://graphql.anilist.co",
+          "activeUrl": "https://graphql.anilist.co",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "anime_sites",
+      "label": "25 动画站",
+      "entries": [
+        {
+          "id": "kazumi_7sefun",
+          "label": "7sefun · 新番",
+          "primary": "https://www.7sefun.top/",
+          "activeUrl": "https://www.7sefun.top/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_aafun",
+          "label": "aafun · 新番",
+          "primary": "https://www.moonci.com/",
+          "activeUrl": "https://www.moonci.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_age",
+          "label": "AGE · 新番",
+          "primary": "https://www.agedm.io/",
+          "activeUrl": "https://www.agedm.io/",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 403"
+        },
+        {
+          "id": "kazumi_akianime",
+          "label": "akianime · 新番",
+          "primary": "https://www.akianime.cc/",
+          "activeUrl": "https://www.akianime.cc/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_anime7",
+          "label": "anime7 · 新番",
+          "primary": "https://anime7.top/",
+          "activeUrl": "https://anime7.top/",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 500"
+        },
+        {
+          "id": "kazumi_baimao",
+          "label": "baimao · 新番",
+          "primary": "https://www.baimaodm.com/",
+          "activeUrl": "https://www.baimaodm.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_dalvdm",
+          "label": "dalvdm · 新番",
+          "primary": "https://www.sbdl.cc/",
+          "activeUrl": "https://www.sbdl.cc/",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 403"
+        },
+        {
+          "id": "kazumi_dm84",
+          "label": "DM84 · 新番",
+          "primary": "https://dmbus.cc/",
+          "activeUrl": "https://dmbus.cc/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_ezdmw",
+          "label": "ezdmw · 新番",
+          "primary": "https://m.ezdmw.org/",
+          "activeUrl": "https://m.ezdmw.org/",
+          "backups": [],
+          "status": "red",
+          "detail": "ERR URLError"
+        },
+        {
+          "id": "kazumi_fqdm",
+          "label": "FQDM · 新番",
+          "primary": "https://www.fqdm.cc/",
+          "activeUrl": "https://www.fqdm.cc/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_girigirilove",
+          "label": "giriGiriLove · 新番",
+          "primary": "https://ani.girigirilove.com",
+          "activeUrl": "https://ani.girigirilove.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_lmm",
+          "label": "LMM · 新番",
+          "primary": "https://www.lmm22.com/",
+          "activeUrl": "https://www.lmm22.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_mgnacg",
+          "label": "mgnacg · 新番",
+          "primary": "https://www.mgnacg.com/media/",
+          "activeUrl": "https://www.mgnacg.com/media/",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 404"
+        },
+        {
+          "id": "kazumi_moonci",
+          "label": "moonci · 新番",
+          "primary": "https://www.moonci.com/",
+          "activeUrl": "https://www.moonci.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_mutefun",
+          "label": "mutefun · 新番",
+          "primary": "https://www.mutedm.com",
+          "activeUrl": "https://www.mutedm.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_mxdm",
+          "label": "MXdm · 新番",
+          "primary": "https://www.dcc3.com",
+          "activeUrl": "https://www.dcc3.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_omofun",
+          "label": "omofun · 新番",
+          "primary": "https://omofun.in/",
+          "activeUrl": "https://omofun.in/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_sorani",
+          "label": "sorani · 新番",
+          "primary": "https://www.sorani.net/",
+          "activeUrl": "https://www.sorani.net/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_tvtfun",
+          "label": "TvTFun · 新番",
+          "primary": "https://www.tvtfun.net",
+          "activeUrl": "https://www.tvtfun.net",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_wydm",
+          "label": "WYDM · 新番",
+          "primary": "https://www.vdm5.com/",
+          "activeUrl": "https://www.vdm5.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_xfdm",
+          "label": "xfdm · 新番",
+          "primary": "https://anime.xifanacg.com/",
+          "activeUrl": "https://anime.xifanacg.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_xfdmneo",
+          "label": "xfdmneo · 新番",
+          "primary": "https://dm1.xfdm.pro/",
+          "activeUrl": "https://dm1.xfdm.pro/",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 500"
+        },
+        {
+          "id": "kazumi_xfdmnext",
+          "label": "xfdmnext · 新番",
+          "primary": "https://next.xifanacg.com/",
+          "activeUrl": "https://next.xifanacg.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_xigua",
+          "label": "xigua · 新番",
+          "primary": "https://cn.xgcartoon.com/",
+          "activeUrl": "https://cn.xgcartoon.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "kazumi_yishijie",
+          "label": "yishijie · 新番",
+          "primary": "https://www.dmmiku.com/",
+          "activeUrl": "https://www.dmmiku.com/",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "international_hd",
+      "label": "国际高清站",
+      "entries": [
+        {
+          "id": "hdhub_stremio",
+          "label": "HDHUB · Stremio",
+          "primary": "https://hdhub.thevolecitor.qzz.io",
+          "activeUrl": "https://hdhub.thevolecitor.qzz.io",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "4khdhub_direct",
+          "label": "4KHDHub 原生备链",
+          "primary": "https://4khdhub.lol",
+          "activeUrl": "https://4khdhub.lol",
+          "backups": [
+            "https://4khdhub.one"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "moviesdrive_api",
+          "label": "MoviesDrive 国际4K",
+          "primary": "https://new6.moviesdrive.cyou",
+          "activeUrl": "https://new6.moviesdrive.cyou",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "onetouchtv_api",
+          "label": "OneTouchTV 亚洲剧",
+          "primary": "https://api3.devcorp.me",
+          "activeUrl": "https://api3.devcorp.me",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "live_epg",
+      "label": "直播与台标",
+      "entries": [
+        {
+          "id": "iptvbomb_m3u",
+          "label": "iptvbomb 直播源",
+          "primary": "https://fastly.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+          "activeUrl": "https://fastly.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+          "backups": [
+            "https://gcore.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+            "https://cdn.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+            "https://raw.githubusercontent.com/cbdoglolz/iptvbomb/main/dist/iptvbomb-ipv4.m3u"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "guovin_m3u",
+          "label": "Guovin IPTV 备源",
+          "primary": "https://fastly.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+          "activeUrl": "https://fastly.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+          "backups": [
+            "https://gcore.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "suxuang_m3u",
+          "label": "suxuang IPTV 备源",
+          "primary": "https://fastly.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+          "activeUrl": "https://fastly.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "fanmingming_logos",
+          "label": "电视高清台标 CDN",
+          "primary": "https://fastly.jsdelivr.net/gh/fanmingming/live@main/tv",
+          "activeUrl": "https://fastly.jsdelivr.net/gh/fanmingming/live@main/tv",
+          "backups": [
+            "https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv",
+            "https://testingcf.jsdelivr.net/gh/fanmingming/live@main/tv"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "体育赛程与积分榜",
+      "entries": [
+        {
+          "id": "zhibo8_scores",
+          "label": "直播吧实时比分",
+          "primary": "https://bifen4m.qiumibao.com",
+          "activeUrl": "https://bifen4m.qiumibao.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "openfootball",
+          "label": "OpenFootball 权威赛程",
+          "primary": "https://cdn.jsdelivr.net/gh/openfootball/football.json@master",
+          "activeUrl": "https://cdn.jsdelivr.net/gh/openfootball/football.json@master",
+          "backups": [
+            "https://fastly.jsdelivr.net/gh/openfootball/football.json@master"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "espn_nba",
+          "label": "ESPN NBA 赛程",
+          "primary": "https://site.api.espn.com",
+          "activeUrl": "https://site.api.espn.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "dongqiudi_standings",
+          "label": "懂球帝足球积分榜",
+          "primary": "https://www.dongqiudi.com",
+          "activeUrl": "https://www.dongqiudi.com",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 567"
+        },
+        {
+          "id": "sina_nba_standings",
+          "label": "新浪 NBA 积分榜",
+          "primary": "https://slamdunk.sports.sina.com.cn",
+          "activeUrl": "https://slamdunk.sports.sina.com.cn",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "subtitles",
+      "label": "在线字幕",
+      "entries": [
+        {
+          "id": "opensubtitles_v3",
+          "label": "OpenSubtitles V3 公共",
+          "primary": "https://opensubtitles-v3.strem.io",
+          "activeUrl": "https://opensubtitles-v3.strem.io",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "subdl_api",
+          "label": "SubDL API",
+          "primary": "https://api.subdl.com",
+          "activeUrl": "https://api.subdl.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "assrt_api",
+          "label": "ASSRT 伪射手",
+          "primary": "https://api.assrt.net",
+          "activeUrl": "https://api.assrt.net",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "danmaku",
+      "label": "弹幕服务",
+      "entries": [
+        {
+          "id": "dandanplay_public",
+          "label": "弹弹play 公共镜像",
+          "primary": "https://danmaku-api.152468.xyz/api/v2",
+          "activeUrl": "https://danmaku-api.152468.xyz/api/v2",
+          "backups": [
+            "https://api.dandanplay.net/api/v2"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "bilibili_dm",
+          "label": "B站正片弹幕",
+          "primary": "https://api.bilibili.com",
+          "activeUrl": "https://api.bilibili.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "skip_markers",
+      "label": "片头片尾云端库",
+      "entries": [
+        {
+          "id": "aniskip_api",
+          "label": "AniSkip v2 动画跳过",
+          "primary": "https://api.aniskip.com",
+          "activeUrl": "https://api.aniskip.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "theintrodb_api",
+          "label": "TheIntroDB v4 剧集跳过",
+          "primary": "https://api.theintrodb.org",
+          "activeUrl": "https://api.theintrodb.org",
+          "backups": [],
+          "status": "red",
+          "detail": "HTTP 403"
+        }
+      ]
+    }
+  ]
+}
