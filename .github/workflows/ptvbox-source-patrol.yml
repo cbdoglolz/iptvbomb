@@ -1,0 +1,66 @@
+name: Ptvbox Daily Source Patrol
+
+on:
+  schedule:
+    # Run daily around 09:00 Beijing Time (00:58 UTC to avoid :00 queue spikes)
+    - cron: "58 0 * * *"
+  workflow_dispatch:
+    inputs:
+      send_wecom:
+        description: "Send WeCom daily summary (if PTVBOX_WECHAT_WEBHOOK_URL is set)"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install signing dependency
+        run: python -m pip install --quiet cryptography
+
+      - name: Run 8-domain source patrol and RSA-2048 signing
+        env:
+          PATROL_SIGNING_PRIVATE_KEY_PEM: ${{ secrets.PATROL_SIGNING_PRIVATE_KEY_PEM }}
+        run: |
+          python3 scripts/ptvbox_source_patrol.py \
+            --registry ptvbox/public-sources-registry.json \
+            --public-key ptvbox/ptvbox-patrol-public.pem \
+            --out-dir dist/ptvbox \
+            --iptv-stats dist/stats.json \
+            --summary-out /tmp/ptvbox-wecom-summary.txt
+
+      - name: Commit signed manifest and purge jsDelivr cache
+        run: |
+          git config user.name "ptvbox-patrol-bot"
+          git config user.email "ptvbox-patrol-bot@users.noreply.github.com"
+          git add dist/ptvbox/
+          if git diff --cached --quiet; then
+            echo "No dist/ptvbox changes to commit."
+          else
+            git commit -m "chore(ptvbox): daily signed source patrol ($(date -u +'%Y-%m-%d'))"
+            git pull --rebase origin main
+            git push origin main
+            curl -fsS "https://purge.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/ptvbox/manifest-v2.json" || true
+            curl -fsS "https://purge.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/ptvbox/manifest-v2.sig" || true
+            curl -fsS "https://purge.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/ptvbox/health-report.json" || true
+          fi
+
+      - name: Send link-free WeCom daily summary (when PTVBOX_WECHAT_WEBHOOK_URL is set)
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.send_wecom == true }}
+        env:
+          PTVBOX_WECHAT_WEBHOOK_URL: ${{ secrets.PTVBOX_WECHAT_WEBHOOK_URL }}
+        run: |
+          python3 scripts/ptvbox_source_patrol.py --send-wecom-file /tmp/ptvbox-wecom-summary.txt

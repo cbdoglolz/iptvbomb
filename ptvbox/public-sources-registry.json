@@ -1,0 +1,542 @@
+{
+  "schema": 2,
+  "version": 1,
+  "revision": "0000000000000000000000000000000000000000000000000000000000000000",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "minClient": "1.2.0",
+  "domains": [
+    {
+      "id": "metadata",
+      "label": "影视资料",
+      "entries": [
+        {
+          "id": "tmdb_api",
+          "label": "TMDB API",
+          "primary": "https://api.themoviedb.org/3",
+          "backups": [],
+          "probePath": "/configuration",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "tmdb_image",
+          "label": "TMDB 图片",
+          "primary": "https://image.tmdb.org/t/p",
+          "backups": [],
+          "probePath": "",
+          "expect": "any",
+          "critical": true
+        },
+        {
+          "id": "douban_rexxar",
+          "label": "豆瓣 Rexxar",
+          "primary": "https://m.douban.com/rexxar/api/v2",
+          "backups": [],
+          "probePath": "/subject_collection/movie_showing/items?start=0&count=1",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "imdb_suggest",
+          "label": "IMDb Suggest",
+          "primary": "https://v3.sg.media-imdb.com",
+          "backups": [],
+          "probePath": "/suggestion/x/dune.json",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "cinemeta",
+          "label": "Cinemeta",
+          "primary": "https://v3-cinemeta.strem.io",
+          "backups": [],
+          "probePath": "/manifest.json",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "bangumi_api",
+          "label": "Bangumi API",
+          "primary": "https://api.bgm.tv",
+          "backups": [],
+          "probePath": "/calendar",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "anilist_graphql",
+          "label": "AniList GraphQL",
+          "primary": "https://graphql.anilist.co",
+          "backups": [],
+          "probePath": "",
+          "expect": "graphql",
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "anime_sites",
+      "label": "25 动画站",
+      "entries": [
+        {
+          "id": "kazumi_7sefun",
+          "label": "7sefun · 新番",
+          "primary": "https://www.7sefun.top/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_aafun",
+          "label": "aafun · 新番",
+          "primary": "https://www.moonci.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_age",
+          "label": "AGE · 新番",
+          "primary": "https://www.agedm.io/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_akianime",
+          "label": "akianime · 新番",
+          "primary": "https://www.akianime.cc/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_anime7",
+          "label": "anime7 · 新番",
+          "primary": "https://anime7.top/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_baimao",
+          "label": "baimao · 新番",
+          "primary": "https://www.baimaodm.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_dalvdm",
+          "label": "dalvdm · 新番",
+          "primary": "https://www.sbdl.cc/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_dm84",
+          "label": "DM84 · 新番",
+          "primary": "https://dmbus.cc/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_ezdmw",
+          "label": "ezdmw · 新番",
+          "primary": "https://m.ezdmw.org/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_fqdm",
+          "label": "FQDM · 新番",
+          "primary": "https://www.fqdm.cc/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_girigirilove",
+          "label": "giriGiriLove · 新番",
+          "primary": "https://ani.girigirilove.com",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_lmm",
+          "label": "LMM · 新番",
+          "primary": "https://www.lmm22.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_mgnacg",
+          "label": "mgnacg · 新番",
+          "primary": "https://www.mgnacg.com/media/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_moonci",
+          "label": "moonci · 新番",
+          "primary": "https://www.moonci.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_mutefun",
+          "label": "mutefun · 新番",
+          "primary": "https://www.mutedm.com",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_mxdm",
+          "label": "MXdm · 新番",
+          "primary": "https://www.dcc3.com",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_omofun",
+          "label": "omofun · 新番",
+          "primary": "https://omofun.in/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_sorani",
+          "label": "sorani · 新番",
+          "primary": "https://www.sorani.net/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_tvtfun",
+          "label": "TvTFun · 新番",
+          "primary": "https://www.tvtfun.net",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_wydm",
+          "label": "WYDM · 新番",
+          "primary": "https://www.vdm5.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_xfdm",
+          "label": "xfdm · 新番",
+          "primary": "https://anime.xifanacg.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_xfdmneo",
+          "label": "xfdmneo · 新番",
+          "primary": "https://dm1.xfdm.pro/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_xfdmnext",
+          "label": "xfdmnext · 新番",
+          "primary": "https://next.xifanacg.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_xigua",
+          "label": "xigua · 新番",
+          "primary": "https://cn.xgcartoon.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        },
+        {
+          "id": "kazumi_yishijie",
+          "label": "yishijie · 新番",
+          "primary": "https://www.dmmiku.com/",
+          "backups": [],
+          "probePath": "",
+          "expect": "html",
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "international_hd",
+      "label": "国际高清站",
+      "entries": [
+        {
+          "id": "hdhub_stremio",
+          "label": "HDHUB · Stremio",
+          "primary": "https://hdhub.thevolecitor.qzz.io",
+          "backups": [],
+          "probePath": "/manifest.json",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "4khdhub_direct",
+          "label": "4KHDHub 原生备链",
+          "primary": "https://4khdhub.lol",
+          "backups": [
+            "https://4khdhub.one"
+          ],
+          "probePath": "/",
+          "expect": "html",
+          "critical": true,
+          "domainFeedKey": "4khdhub"
+        },
+        {
+          "id": "moviesdrive_api",
+          "label": "MoviesDrive 国际4K",
+          "primary": "https://new6.moviesdrive.cyou",
+          "backups": [],
+          "probePath": "/wp-json/wp/v2/posts?per_page=1",
+          "expect": "json",
+          "critical": true,
+          "domainFeedKey": "moviesdrive"
+        },
+        {
+          "id": "onetouchtv_api",
+          "label": "OneTouchTV 亚洲剧",
+          "primary": "https://api3.devcorp.me",
+          "backups": [],
+          "probePath": "/vod/search?page=1&keyword=test",
+          "expect": "any",
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "live_epg",
+      "label": "直播与台标",
+      "entries": [
+        {
+          "id": "iptvbomb_m3u",
+          "label": "iptvbomb 直播源",
+          "primary": "https://fastly.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+          "backups": [
+            "https://gcore.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+            "https://cdn.jsdelivr.net/gh/cbdoglolz/iptvbomb@main/dist/iptvbomb-ipv4.m3u",
+            "https://raw.githubusercontent.com/cbdoglolz/iptvbomb/main/dist/iptvbomb-ipv4.m3u"
+          ],
+          "probePath": "",
+          "expect": "m3u",
+          "critical": true
+        },
+        {
+          "id": "guovin_m3u",
+          "label": "Guovin IPTV 备源",
+          "primary": "https://fastly.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+          "backups": [
+            "https://gcore.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u"
+          ],
+          "probePath": "",
+          "expect": "m3u",
+          "critical": false
+        },
+        {
+          "id": "suxuang_m3u",
+          "label": "suxuang IPTV 备源",
+          "primary": "https://fastly.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+          "backups": [],
+          "probePath": "",
+          "expect": "m3u",
+          "critical": false
+        },
+        {
+          "id": "fanmingming_logos",
+          "label": "电视高清台标 CDN",
+          "primary": "https://fastly.jsdelivr.net/gh/fanmingming/live@main/tv",
+          "backups": [
+            "https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv",
+            "https://testingcf.jsdelivr.net/gh/fanmingming/live@main/tv"
+          ],
+          "probePath": "/CCTV1.png",
+          "expect": "any",
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "体育赛程与积分榜",
+      "entries": [
+        {
+          "id": "zhibo8_scores",
+          "label": "直播吧实时比分",
+          "primary": "https://bifen4m.qiumibao.com",
+          "backups": [],
+          "probePath": "/json/list.htm",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "openfootball",
+          "label": "OpenFootball 权威赛程",
+          "primary": "https://cdn.jsdelivr.net/gh/openfootball/football.json@master",
+          "backups": [
+            "https://fastly.jsdelivr.net/gh/openfootball/football.json@master"
+          ],
+          "probePath": "/2025-26/en.1.json",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "espn_nba",
+          "label": "ESPN NBA 赛程",
+          "primary": "https://site.api.espn.com",
+          "backups": [],
+          "probePath": "/apis/site/v2/sports/basketball/nba/scoreboard",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "dongqiudi_standings",
+          "label": "懂球帝足球积分榜",
+          "primary": "https://www.dongqiudi.com",
+          "backups": [],
+          "probePath": "/sport-data/soccer/biz/data/standing?competition_id=4&app=dqd&version=0&platform=web",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "sina_nba_standings",
+          "label": "新浪 NBA 积分榜",
+          "primary": "https://slamdunk.sports.sina.com.cn",
+          "backups": [],
+          "probePath": "/api?p=radar&s=team_standing&a=conference",
+          "expect": "json",
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "subtitles",
+      "label": "在线字幕",
+      "entries": [
+        {
+          "id": "opensubtitles_v3",
+          "label": "OpenSubtitles V3 公共",
+          "primary": "https://opensubtitles-v3.strem.io",
+          "backups": [],
+          "probePath": "/manifest.json",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "subdl_api",
+          "label": "SubDL API",
+          "primary": "https://api.subdl.com",
+          "backups": [],
+          "probePath": "/",
+          "expect": "any",
+          "critical": false
+        },
+        {
+          "id": "assrt_api",
+          "label": "ASSRT 伪射手",
+          "primary": "https://api.assrt.net",
+          "backups": [],
+          "probePath": "/",
+          "expect": "any",
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "danmaku",
+      "label": "弹幕服务",
+      "entries": [
+        {
+          "id": "dandanplay_public",
+          "label": "弹弹play 公共镜像",
+          "primary": "https://danmaku-api.152468.xyz/api/v2",
+          "backups": [
+            "https://api.dandanplay.net/api/v2"
+          ],
+          "probePath": "/search/anime?keyword=test",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "bilibili_dm",
+          "label": "B站正片弹幕",
+          "primary": "https://api.bilibili.com",
+          "backups": [],
+          "probePath": "/x/frontend/finger/spi",
+          "expect": "json",
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "skip_markers",
+      "label": "片头片尾云端库",
+      "entries": [
+        {
+          "id": "aniskip_api",
+          "label": "AniSkip v2 动画跳过",
+          "primary": "https://api.aniskip.com",
+          "backups": [],
+          "probePath": "/v2/skip-times/52991/1?types=op&episodeLength=1440",
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "theintrodb_api",
+          "label": "TheIntroDB v4 剧集跳过",
+          "primary": "https://api.theintrodb.org",
+          "backups": [],
+          "probePath": "/v4/media?tmdb_id=1399&season=1&episode=1",
+          "expect": "json",
+          "critical": true
+        }
+      ]
+    }
+  ]
+}
