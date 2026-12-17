@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "b28733ea47cad43371a259ed063d96ebed2ec901f58c8a561a6ad06231354374",
-  "generatedAt": "2026-12-16T11:59:21Z",
+  "revision": "3f5bbc53d0048a0b2ccf567d02aa9c1c41ffecec3cb79fe25a14cf1f6ff1d044",
+  "generatedAt": "2026-12-17T06:47:32Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -121,7 +121,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 500"
+          "detail": "HTTP 503"
         },
         {
           "id": "kazumi_baimao",
@@ -440,7 +440,7 @@
           "activeUrl": "https://www.dongqiudi.com",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 567"
+          "detail": "HTTP 200 non-json"
         },
         {
           "id": "sina_nba_standings",
