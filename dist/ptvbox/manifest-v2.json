@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "6d73d23c266d9514839224acc601c36d20a8a3b7dfe1bae5b0e14f35aa5f6667",
-  "generatedAt": "2026-12-19T05:50:18Z",
+  "revision": "4167cbe4541a4fb5d76623f6f994d7c98448f3a4249ae028b3071be21b2bebb0",
+  "generatedAt": "2026-12-20T05:48:40Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -102,8 +102,8 @@
           "primary": "https://www.agedm.io/",
           "activeUrl": "https://www.agedm.io/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_akianime",
@@ -121,7 +121,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 500"
+          "detail": "HTTP 200 CF-Challenge"
         },
         {
           "id": "kazumi_baimao",
@@ -165,8 +165,8 @@
           "primary": "https://www.fqdm.cc/",
           "activeUrl": "https://www.fqdm.cc/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 502"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_girigirilove",
@@ -255,8 +255,8 @@
           "primary": "https://www.vdm5.com/",
           "activeUrl": "https://www.vdm5.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         },
         {
           "id": "kazumi_xfdm",
@@ -264,8 +264,8 @@
           "primary": "https://anime.xifanacg.com/",
           "activeUrl": "https://anime.xifanacg.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "kazumi_xfdmneo",
@@ -282,8 +282,8 @@
           "primary": "https://next.xifanacg.com/",
           "activeUrl": "https://next.xifanacg.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "kazumi_xigua",
@@ -291,8 +291,8 @@
           "primary": "https://cn.xgcartoon.com/",
           "activeUrl": "https://cn.xgcartoon.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 502"
         },
         {
           "id": "kazumi_yishijie",
@@ -531,8 +531,8 @@
           "primary": "https://api.theintrodb.org",
           "activeUrl": "https://api.theintrodb.org",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         }
       ]
     }
