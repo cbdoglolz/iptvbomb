@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "857b498c897a86ed55295e5f77934a25cc6fd17ce0727735a5b033b29d4ccf67",
-  "generatedAt": "2026-12-21T06:39:48Z",
+  "revision": "2a25650eb722f32541ac5fe832b67a5274a8a3e469fe2fdb341423e51580664d",
+  "generatedAt": "2026-12-22T07:11:13Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -334,7 +334,9 @@
           "label": "MoviesDrive 国际4K",
           "primary": "https://new6.moviesdrive.cyou",
           "activeUrl": "https://new6.moviesdrive.cyou",
-          "backups": [],
+          "backups": [
+            "https://new7.moviesdrive.cyou"
+          ],
           "status": "green",
           "detail": "HTTP 200"
         },
