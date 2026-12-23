@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "2a25650eb722f32541ac5fe832b67a5274a8a3e469fe2fdb341423e51580664d",
-  "generatedAt": "2026-12-22T07:11:13Z",
+  "revision": "e7e03cdf075e46f637f7f7e563c4147a3fbde95809b1ccabe520035c2c397ac0",
+  "generatedAt": "2026-12-23T06:46:37Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -102,8 +102,8 @@
           "primary": "https://www.agedm.io/",
           "activeUrl": "https://www.agedm.io/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_akianime",
@@ -121,7 +121,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 500"
+          "detail": "HTTP 200 CF-Challenge"
         },
         {
           "id": "kazumi_baimao",
@@ -255,8 +255,8 @@
           "primary": "https://www.vdm5.com/",
           "activeUrl": "https://www.vdm5.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         },
         {
           "id": "kazumi_xfdm",
@@ -291,8 +291,8 @@
           "primary": "https://cn.xgcartoon.com/",
           "activeUrl": "https://cn.xgcartoon.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 502"
         },
         {
           "id": "kazumi_yishijie",
@@ -441,8 +441,8 @@
           "primary": "https://www.dongqiudi.com",
           "activeUrl": "https://www.dongqiudi.com",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 567"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "sina_nba_standings",
@@ -533,8 +533,8 @@
           "primary": "https://api.theintrodb.org",
           "activeUrl": "https://api.theintrodb.org",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         }
       ]
     }
