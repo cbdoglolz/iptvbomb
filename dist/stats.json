@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 07:58 CST",
+  "updated_at": "2026-12-25 07:55 CST",
   "verified": true,
   "ffprobe_enabled": true,
-  "ipv4_channels": 204,
-  "ipv4_routes": 453,
-  "all_channels": 204,
-  "all_routes": 453,
+  "ipv4_channels": 232,
+  "ipv4_routes": 509,
+  "all_channels": 232,
+  "all_routes": 509,
   "core_status": {
     "CCTV-1 综合": 5,
     "CCTV-5 体育": 2,
