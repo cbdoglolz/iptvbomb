@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "e7e03cdf075e46f637f7f7e563c4147a3fbde95809b1ccabe520035c2c397ac0",
-  "generatedAt": "2026-12-23T06:46:37Z",
+  "revision": "f450138925f28805e4705e6e12389aa3f3964c76bca8af0402e097c603960300",
+  "generatedAt": "2026-12-24T06:55:32Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -60,8 +60,8 @@
           "primary": "https://api.bgm.tv",
           "activeUrl": "https://api.bgm.tv",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "anilist_graphql",
@@ -102,8 +102,8 @@
           "primary": "https://www.agedm.io/",
           "activeUrl": "https://www.agedm.io/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         },
         {
           "id": "kazumi_akianime",
@@ -121,7 +121,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 200 CF-Challenge"
+          "detail": "HTTP 500"
         },
         {
           "id": "kazumi_baimao",
@@ -255,8 +255,8 @@
           "primary": "https://www.vdm5.com/",
           "activeUrl": "https://www.vdm5.com/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_xfdm",
@@ -291,8 +291,8 @@
           "primary": "https://cn.xgcartoon.com/",
           "activeUrl": "https://cn.xgcartoon.com/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 502"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_yishijie",
@@ -533,8 +533,8 @@
           "primary": "https://api.theintrodb.org",
           "activeUrl": "https://api.theintrodb.org",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         }
       ]
     }
