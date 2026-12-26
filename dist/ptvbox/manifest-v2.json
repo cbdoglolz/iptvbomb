@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "ed8eb7ec56e056ec9f6231d322ac12865f42bc7b5ae47af2901bdec9dbdef3e3",
-  "generatedAt": "2026-12-25T07:14:17Z",
+  "revision": "2a25650eb722f32541ac5fe832b67a5274a8a3e469fe2fdb341423e51580664d",
+  "generatedAt": "2026-12-26T06:53:15Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -93,8 +93,8 @@
           "primary": "https://www.moonci.com/",
           "activeUrl": "https://www.moonci.com/",
           "backups": [],
-          "status": "red",
-          "detail": "ERR TimeoutError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_age",
@@ -121,7 +121,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 503"
+          "detail": "HTTP 500"
         },
         {
           "id": "kazumi_baimao",
@@ -201,8 +201,8 @@
           "primary": "https://www.moonci.com/",
           "activeUrl": "https://www.moonci.com/",
           "backups": [],
-          "status": "red",
-          "detail": "ERR TimeoutError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_mutefun",
