@@ -501,6 +501,15 @@
           ],
           "probePath": "/search/anime?keyword=test",
           "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "dandanplay_relay",
+          "label": "弹弹play 免Key中继",
+          "primary": "https://api.danmaku.weeblify.app/ddp/v1",
+          "backups": [],
+          "probePath": "?path=%2Fv2%2Fsearch%2Fanime%3Fkeyword%3Dtest",
+          "expect": "json",
           "critical": true
         },
         {
@@ -509,6 +518,37 @@
           "primary": "https://api.bilibili.com",
           "backups": [],
           "probePath": "/x/frontend/finger/spi",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "animeko_danmaku",
+          "label": "Animeko 番剧弹幕云",
+          "primary": "https://api.animeko.org",
+          "backups": [
+            "https://danmaku-global.myani.org",
+            "https://danmaku-cn.myani.org",
+            "https://s1.animeko.openani.org"
+          ],
+          "probePath": "/v1/danmaku/1227087",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "iqiyi_danmaku",
+          "label": "爱奇艺直连弹幕",
+          "primary": "https://search.video.iqiyi.com",
+          "backups": [],
+          "probePath": "/o?if=html5&key=%E8%88%AA%E6%B5%B7%E7%8E%8B&pageNum=1&pageSize=1",
+          "expect": "json",
+          "critical": false
+        },
+        {
+          "id": "tencent_danmaku",
+          "label": "腾讯视频直连弹幕",
+          "primary": "https://dm.video.qq.com",
+          "backups": [],
+          "probePath": "/barrage/base/q4100dpkd26",
           "expect": "json",
           "critical": false
         }

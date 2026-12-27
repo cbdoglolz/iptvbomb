@@ -52,7 +52,7 @@ def classify_failure(detail: str) -> str:
         return "cf_403"
     if any(k in low for k in ("timeout", "urlerror", "sslerror", "gaierror", "connection", "reset", "eof", "oserror")):
         return "timeout_dns"
-    if any(k in low for k in ("http 5", "http 4", "non-json", "non-m3u", "empty-html")):
+    if any(k in low for k in ("http 5", "http 4", "non-json", "non-m3u", "empty-html", "api-error", "api-code")):
         return "http_5xx_or_body"
     return "other"
 
@@ -82,6 +82,18 @@ def probe_url(url: str, expect: str, timeout: float = 10.0) -> tuple[bool, str, 
                 s = body.lstrip()
                 if not (s.startswith("{") or s.startswith("[")):
                     return False, f"HTTP {code} non-json", ms
+                try:
+                    parsed = json.loads(s)
+                except Exception:
+                    parsed = None
+                if isinstance(parsed, dict):
+                    err_code = parsed.get("errorCode")
+                    if parsed.get("success") is False or (isinstance(err_code, int) and err_code in (401, 403, 429, 500, 502, 503)):
+                        tag = err_code if err_code not in (None, 0) else "false"
+                        return False, f"HTTP {code} api-error-{tag}", ms
+                    api_code = parsed.get("code")
+                    if isinstance(api_code, int) and api_code in (-412, -403, -400, 429):
+                        return False, f"HTTP {code} api-code-{api_code}", ms
             elif expect == "m3u":
                 if "#EXTM3U" not in body and "#EXTINF" not in body:
                     return False, f"HTTP {code} non-m3u", ms
@@ -142,6 +154,8 @@ def probe_entry(entry: dict[str, Any], domain_feed: dict[str, str], skip_network
     def full_url(base: str) -> str:
         if not probe_path:
             return base
+        if probe_path.startswith("?"):
+            return base.rstrip("/") + probe_path
         return base.rstrip("/") + "/" + probe_path.lstrip("/")
 
     ok, detail, ms = probe_url(full_url(primary), expect, timeout=timeout)
@@ -243,7 +257,7 @@ def build_wecom_summary(report: dict[str, Any], signed: bool) -> str:
         lines.append("")
         lines.append("【较昨日变化】")
         if not newly_broken and not newly_backup and not newly_recovered:
-            lines.append("• 全部 52 项源状态与昨日一致，无新增故障或切换。")
+            lines.append(f"• 全部 {total} 项源状态与昨日一致，无新增故障或切换。")
         else:
             if newly_broken:
                 shown = "、".join(f"{x['label']}({x['reason']})" for x in newly_broken[:5])
