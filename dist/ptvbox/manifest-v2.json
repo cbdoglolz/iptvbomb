@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "8de81ad2e78d29af7e3ec2cafb9491d98da4bfc850a42e911600982568bbb474",
-  "generatedAt": "2026-12-27T06:45:11Z",
+  "revision": "0ebac6c1739d01ff6ad5b57473d5b3489b55e1af18052e9225abca1eb02cd9b4",
+  "generatedAt": "2026-12-27T19:48:50Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -334,9 +334,7 @@
           "label": "MoviesDrive 国际4K",
           "primary": "https://new6.moviesdrive.cyou",
           "activeUrl": "https://new6.moviesdrive.cyou",
-          "backups": [
-            "https://new7.moviesdrive.cyou"
-          ],
+          "backups": [],
           "status": "green",
           "detail": "HTTP 200"
         },
@@ -441,8 +439,8 @@
           "primary": "https://www.dongqiudi.com",
           "activeUrl": "https://www.dongqiudi.com",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 567"
         },
         {
           "id": "sina_nba_standings",
@@ -500,6 +498,15 @@
           "backups": [
             "https://api.dandanplay.net/api/v2"
           ],
+          "status": "red",
+          "detail": "HTTP 200 api-error-429"
+        },
+        {
+          "id": "dandanplay_relay",
+          "label": "弹弹play 免Key中继",
+          "primary": "https://api.danmaku.weeblify.app/ddp/v1",
+          "activeUrl": "https://api.danmaku.weeblify.app/ddp/v1",
+          "backups": [],
           "status": "green",
           "detail": "HTTP 200"
         },
@@ -508,6 +515,37 @@
           "label": "B站正片弹幕",
           "primary": "https://api.bilibili.com",
           "activeUrl": "https://api.bilibili.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "animeko_danmaku",
+          "label": "Animeko 番剧弹幕云",
+          "primary": "https://api.animeko.org",
+          "activeUrl": "https://api.animeko.org",
+          "backups": [
+            "https://danmaku-global.myani.org",
+            "https://danmaku-cn.myani.org",
+            "https://s1.animeko.openani.org"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "iqiyi_danmaku",
+          "label": "爱奇艺直连弹幕",
+          "primary": "https://search.video.iqiyi.com",
+          "activeUrl": "https://search.video.iqiyi.com",
+          "backups": [],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "tencent_danmaku",
+          "label": "腾讯视频直连弹幕",
+          "primary": "https://dm.video.qq.com",
+          "activeUrl": "https://dm.video.qq.com",
           "backups": [],
           "status": "green",
           "detail": "HTTP 200"
