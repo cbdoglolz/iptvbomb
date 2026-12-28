@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "0ebac6c1739d01ff6ad5b57473d5b3489b55e1af18052e9225abca1eb02cd9b4",
-  "generatedAt": "2026-12-27T19:48:50Z",
+  "revision": "c4b4ef57b7a4c9b5cca05a4c5cec080d80fe618c996cb40da84864de3394ef3b",
+  "generatedAt": "2026-12-28T07:36:36Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -121,7 +121,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 503"
+          "detail": "HTTP 500"
         },
         {
           "id": "kazumi_baimao",
@@ -334,7 +334,9 @@
           "label": "MoviesDrive 国际4K",
           "primary": "https://new6.moviesdrive.cyou",
           "activeUrl": "https://new6.moviesdrive.cyou",
-          "backups": [],
+          "backups": [
+            "https://new7.moviesdrive.cyou"
+          ],
           "status": "green",
           "detail": "HTTP 200"
         },
@@ -571,8 +573,8 @@
           "primary": "https://api.theintrodb.org",
           "activeUrl": "https://api.theintrodb.org",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         }
       ]
     }
