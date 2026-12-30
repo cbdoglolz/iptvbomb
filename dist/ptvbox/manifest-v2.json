@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "4976b174e8f1490b194da7ba1faeaedea39562a8f8a53e5bc7d5f0a42775cec9",
-  "generatedAt": "2026-12-29T07:49:55Z",
+  "revision": "99d98be532b7ead624ef61cc3f92c87a3453f49c6088ccdfff1a14286911c2b8",
+  "generatedAt": "2026-12-30T07:29:49Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -129,8 +129,8 @@
           "primary": "https://www.baimaodm.com/",
           "activeUrl": "https://www.baimaodm.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "kazumi_dalvdm",
@@ -500,8 +500,8 @@
           "backups": [
             "https://api.dandanplay.net/api/v2"
           ],
-          "status": "red",
-          "detail": "ERR TimeoutError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "dandanplay_relay",
