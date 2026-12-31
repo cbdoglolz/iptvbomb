@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "20b5e17757afd0287aed3a4fe9eda9ec00d2e79474ed89294a89b2b7a95143d0",
-  "generatedAt": "2026-12-31T07:18:05Z",
+  "revision": "4a89f743f9fa0608fc74bee5f977552075e07a69335fef761e3194f261bf5f28",
+  "generatedAt": "2026-12-31T07:34:34Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -506,8 +506,8 @@
           "primary": "https://api.assrt.net",
           "activeUrl": "https://api.assrt.net",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR TimeoutError"
         }
       ]
     },
@@ -523,8 +523,8 @@
           "backups": [
             "https://api.dandanplay.net/api/v2"
           ],
-          "status": "red",
-          "detail": "ERR TimeoutError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "dandanplay_relay",

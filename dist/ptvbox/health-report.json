@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T07:18:05Z",
-  "generatedAtBeijing": "2026-12-31 15:18",
-  "revision": "20b5e17757afd0287aed3a4fe9eda9ec00d2e79474ed89294a89b2b7a95143d0",
+  "generatedAt": "2026-12-31T07:34:34Z",
+  "generatedAtBeijing": "2026-12-31 15:34",
+  "revision": "4a89f743f9fa0608fc74bee5f977552075e07a69335fef761e3194f261bf5f28",
   "signed": true,
   "totals": {
     "green": 50,
@@ -9,7 +9,7 @@
     "red": 8
   },
   "reachabilityPct": 86.2,
-  "avgLatencyMs": 860,
+  "avgLatencyMs": 734,
   "failCategories": {
     "timeout_dns": 2,
     "cf_403": 2,
@@ -27,7 +27,7 @@
       "green": 8,
       "yellow": 0,
       "red": 1,
-      "avgLatencyMs": 942
+      "avgLatencyMs": 696
     },
     {
       "id": "anime_sites",
@@ -35,7 +35,7 @@
       "green": 20,
       "yellow": 0,
       "red": 5,
-      "avgLatencyMs": 996
+      "avgLatencyMs": 1042
     },
     {
       "id": "international_hd",
@@ -43,7 +43,7 @@
       "green": 4,
       "yellow": 0,
       "red": 0,
-      "avgLatencyMs": 277
+      "avgLatencyMs": 261
     },
     {
       "id": "live_epg",
@@ -51,7 +51,7 @@
       "green": 4,
       "yellow": 0,
       "red": 0,
-      "avgLatencyMs": 676
+      "avgLatencyMs": 149
     },
     {
       "id": "sports",
@@ -59,23 +59,23 @@
       "green": 4,
       "yellow": 0,
       "red": 1,
-      "avgLatencyMs": 908
+      "avgLatencyMs": 649
     },
     {
       "id": "subtitles",
       "label": "在线字幕",
-      "green": 3,
+      "green": 2,
       "yellow": 0,
-      "red": 0,
-      "avgLatencyMs": 842
+      "red": 1,
+      "avgLatencyMs": 388
     },
     {
       "id": "danmaku",
       "label": "弹幕服务",
-      "green": 5,
+      "green": 6,
       "yellow": 0,
-      "red": 1,
-      "avgLatencyMs": 892
+      "red": 0,
+      "avgLatencyMs": 720
     },
     {
       "id": "skip_markers",
@@ -83,7 +83,7 @@
       "green": 2,
       "yellow": 0,
       "red": 0,
-      "avgLatencyMs": 542
+      "avgLatencyMs": 486
     }
   ],
   "iptvStats": {
@@ -93,39 +93,35 @@
   },
   "dayOverDay": {
     "hasPrevious": true,
-    "prevGeneratedAt": "2026-12-30T07:29:49Z",
-    "greenDelta": 3,
+    "prevGeneratedAt": "2026-12-31T07:18:05Z",
+    "greenDelta": 0,
     "yellowDelta": 0,
-    "redDelta": -1,
-    "prevReachabilityPct": 83.9,
-    "prevAvgLatencyMs": 808,
+    "redDelta": 0,
+    "prevReachabilityPct": 86.2,
+    "prevAvgLatencyMs": 860,
     "newlyBroken": [
       {
-        "id": "dandanplay_public",
-        "label": "弹弹play 公共镜像",
+        "id": "assrt_api",
+        "label": "ASSRT 伪射手",
         "reason": "ERR TimeoutError"
       }
     ],
     "newlyBackup": [],
     "newlyRecovered": [
       {
-        "id": "douban_rexxar",
-        "label": "豆瓣 Rexxar"
-      },
-      {
-        "id": "kazumi_baimao",
-        "label": "baimao · 新番"
+        "id": "dandanplay_public",
+        "label": "弹弹play 公共镜像"
       }
     ],
     "stillBrokenCount": 7,
-    "iptvChannelDelta": 23
+    "iptvChannelDelta": 0
   },
   "perEntry": {
     "tmdb_api": {
       "label": "TMDB API",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 96,
+      "latencyMs": 105,
       "detail": "HTTP 401 reachable",
       "failCategory": ""
     },
@@ -133,7 +129,7 @@
       "label": "TMDB 图片",
       "domainId": "metadata",
       "status": "red",
-      "latencyMs": 271,
+      "latencyMs": 230,
       "detail": "HTTP 404",
       "failCategory": "http_5xx_or_body"
     },
@@ -141,7 +137,7 @@
       "label": "豆瓣 Rexxar",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 1033,
+      "latencyMs": 853,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -149,7 +145,7 @@
       "label": "豆瓣微信搜索",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 3614,
+      "latencyMs": 1639,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -157,7 +153,7 @@
       "label": "豆瓣影视联想",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 1984,
+      "latencyMs": 2235,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -165,7 +161,7 @@
       "label": "IMDb Suggest",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 162,
+      "latencyMs": 213,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -173,7 +169,7 @@
       "label": "Cinemeta",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 84,
+      "latencyMs": 158,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -181,7 +177,7 @@
       "label": "Bangumi API",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 339,
+      "latencyMs": 239,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -189,7 +185,7 @@
       "label": "AniList GraphQL",
       "domainId": "metadata",
       "status": "green",
-      "latencyMs": 223,
+      "latencyMs": 123,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -197,7 +193,7 @@
       "label": "7sefun · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 1158,
+      "latencyMs": 946,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -205,7 +201,7 @@
       "label": "aafun · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 1120,
+      "latencyMs": 1483,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -213,7 +209,7 @@
       "label": "AGE · 新番",
       "domainId": "anime_sites",
       "status": "red",
-      "latencyMs": 395,
+      "latencyMs": 326,
       "detail": "HTTP 403",
       "failCategory": "cf_403"
     },
@@ -221,7 +217,7 @@
       "label": "akianime · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 645,
+      "latencyMs": 714,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -229,7 +225,7 @@
       "label": "anime7 · 新番",
       "domainId": "anime_sites",
       "status": "red",
-      "latencyMs": 859,
+      "latencyMs": 886,
       "detail": "HTTP 500",
       "failCategory": "http_5xx_or_body"
     },
@@ -237,7 +233,7 @@
       "label": "baimao · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 2487,
+      "latencyMs": 2500,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -245,7 +241,7 @@
       "label": "dalvdm · 新番",
       "domainId": "anime_sites",
       "status": "red",
-      "latencyMs": 113,
+      "latencyMs": 95,
       "detail": "HTTP 403",
       "failCategory": "cf_403"
     },
@@ -253,7 +249,7 @@
       "label": "DM84 · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 1480,
+      "latencyMs": 1140,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -261,7 +257,7 @@
       "label": "ezdmw · 新番",
       "domainId": "anime_sites",
       "status": "red",
-      "latencyMs": 12152,
+      "latencyMs": 10139,
       "detail": "ERR URLError",
       "failCategory": "timeout_dns"
     },
@@ -269,7 +265,7 @@
       "label": "FQDM · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 2591,
+      "latencyMs": 490,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -277,7 +273,7 @@
       "label": "giriGiriLove · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 234,
+      "latencyMs": 221,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -285,7 +281,7 @@
       "label": "LMM · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 534,
+      "latencyMs": 861,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -293,7 +289,7 @@
       "label": "mgnacg · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 784,
+      "latencyMs": 736,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -301,7 +297,7 @@
       "label": "moonci · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 904,
+      "latencyMs": 1288,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -309,7 +305,7 @@
       "label": "mutefun · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 1144,
+      "latencyMs": 3766,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -317,7 +313,7 @@
       "label": "MXdm · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 597,
+      "latencyMs": 682,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -325,7 +321,7 @@
       "label": "omofun · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 148,
+      "latencyMs": 178,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -333,7 +329,7 @@
       "label": "sorani · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 732,
+      "latencyMs": 767,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -341,7 +337,7 @@
       "label": "TvTFun · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 2318,
+      "latencyMs": 1955,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -349,7 +345,7 @@
       "label": "WYDM · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 614,
+      "latencyMs": 660,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -357,7 +353,7 @@
       "label": "xfdm · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 963,
+      "latencyMs": 1009,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -365,7 +361,7 @@
       "label": "xfdmneo · 新番",
       "domainId": "anime_sites",
       "status": "red",
-      "latencyMs": 597,
+      "latencyMs": 563,
       "detail": "HTTP 500",
       "failCategory": "http_5xx_or_body"
     },
@@ -373,7 +369,7 @@
       "label": "xfdmnext · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 908,
+      "latencyMs": 813,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -381,7 +377,7 @@
       "label": "xigua · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 268,
+      "latencyMs": 278,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -389,7 +385,7 @@
       "label": "yishijie · 新番",
       "domainId": "anime_sites",
       "status": "green",
-      "latencyMs": 301,
+      "latencyMs": 350,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -397,7 +393,7 @@
       "label": "HDHUB · Stremio",
       "domainId": "international_hd",
       "status": "green",
-      "latencyMs": 329,
+      "latencyMs": 285,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -405,7 +401,7 @@
       "label": "4KHDHub 原生备链",
       "domainId": "international_hd",
       "status": "green",
-      "latencyMs": 83,
+      "latencyMs": 113,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -413,7 +409,7 @@
       "label": "MoviesDrive 国际4K",
       "domainId": "international_hd",
       "status": "green",
-      "latencyMs": 479,
+      "latencyMs": 487,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -421,7 +417,7 @@
       "label": "OneTouchTV 亚洲剧",
       "domainId": "international_hd",
       "status": "green",
-      "latencyMs": 217,
+      "latencyMs": 160,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -429,7 +425,7 @@
       "label": "iptvbomb 直播源",
       "domainId": "live_epg",
       "status": "green",
-      "latencyMs": 1791,
+      "latencyMs": 135,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -437,7 +433,7 @@
       "label": "Guovin IPTV 备源",
       "domainId": "live_epg",
       "status": "green",
-      "latencyMs": 310,
+      "latencyMs": 115,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -445,7 +441,7 @@
       "label": "suxuang IPTV 备源",
       "domainId": "live_epg",
       "status": "green",
-      "latencyMs": 242,
+      "latencyMs": 136,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -453,7 +449,7 @@
       "label": "电视高清台标 CDN",
       "domainId": "live_epg",
       "status": "green",
-      "latencyMs": 363,
+      "latencyMs": 210,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -461,7 +457,7 @@
       "label": "直播吧实时比分",
       "domainId": "sports",
       "status": "green",
-      "latencyMs": 1172,
+      "latencyMs": 1175,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -469,7 +465,7 @@
       "label": "OpenFootball 权威赛程",
       "domainId": "sports",
       "status": "green",
-      "latencyMs": 135,
+      "latencyMs": 78,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -477,7 +473,7 @@
       "label": "ESPN NBA 赛程",
       "domainId": "sports",
       "status": "green",
-      "latencyMs": 172,
+      "latencyMs": 132,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -485,7 +481,7 @@
       "label": "懂球帝足球积分榜",
       "domainId": "sports",
       "status": "red",
-      "latencyMs": 1780,
+      "latencyMs": 443,
       "detail": "HTTP 567",
       "failCategory": "http_5xx_or_body"
     },
@@ -493,7 +489,7 @@
       "label": "新浪 NBA 积分榜",
       "domainId": "sports",
       "status": "green",
-      "latencyMs": 2152,
+      "latencyMs": 1210,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -501,7 +497,7 @@
       "label": "OpenSubtitles V3 公共",
       "domainId": "subtitles",
       "status": "green",
-      "latencyMs": 91,
+      "latencyMs": 102,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -509,31 +505,31 @@
       "label": "SubDL API",
       "domainId": "subtitles",
       "status": "green",
-      "latencyMs": 214,
+      "latencyMs": 675,
       "detail": "HTTP 200",
       "failCategory": ""
     },
     "assrt_api": {
       "label": "ASSRT 伪射手",
       "domainId": "subtitles",
-      "status": "green",
-      "latencyMs": 2220,
-      "detail": "HTTP 200",
-      "failCategory": ""
+      "status": "red",
+      "latencyMs": 11451,
+      "detail": "ERR TimeoutError",
+      "failCategory": "timeout_dns"
     },
     "dandanplay_public": {
       "label": "弹弹play 公共镜像",
       "domainId": "danmaku",
-      "status": "red",
-      "latencyMs": 10145,
-      "detail": "ERR TimeoutError",
-      "failCategory": "timeout_dns"
+      "status": "green",
+      "latencyMs": 213,
+      "detail": "HTTP 200",
+      "failCategory": ""
     },
     "dandanplay_relay": {
       "label": "弹弹play 免Key中继",
       "domainId": "danmaku",
       "status": "green",
-      "latencyMs": 470,
+      "latencyMs": 112,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -541,7 +537,7 @@
       "label": "B站正片弹幕",
       "domainId": "danmaku",
       "status": "green",
-      "latencyMs": 424,
+      "latencyMs": 450,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -549,7 +545,7 @@
       "label": "Animeko 番剧弹幕云",
       "domainId": "danmaku",
       "status": "green",
-      "latencyMs": 488,
+      "latencyMs": 491,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -557,7 +553,7 @@
       "label": "爱奇艺直连弹幕",
       "domainId": "danmaku",
       "status": "green",
-      "latencyMs": 2229,
+      "latencyMs": 2317,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -565,7 +561,7 @@
       "label": "腾讯视频直连弹幕",
       "domainId": "danmaku",
       "status": "green",
-      "latencyMs": 847,
+      "latencyMs": 739,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -573,7 +569,7 @@
       "label": "AniSkip v2 动画跳过",
       "domainId": "skip_markers",
       "status": "green",
-      "latencyMs": 469,
+      "latencyMs": 442,
       "detail": "HTTP 200",
       "failCategory": ""
     },
@@ -581,7 +577,7 @@
       "label": "TheIntroDB v4 剧集跳过",
       "domainId": "skip_markers",
       "status": "green",
-      "latencyMs": 616,
+      "latencyMs": 529,
       "detail": "HTTP 200",
       "failCategory": ""
     }
