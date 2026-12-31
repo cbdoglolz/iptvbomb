@@ -2,8 +2,9 @@
   "schema": 2,
   "version": 1,
   "revision": "0000000000000000000000000000000000000000000000000000000000000000",
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-31T00:00:00Z",
   "minClient": "1.2.0",
+  "seasonalOverrides": [],
   "domains": [
     {
       "id": "metadata",
@@ -23,7 +24,7 @@
           "label": "TMDB 图片",
           "primary": "https://image.tmdb.org/t/p",
           "backups": [],
-          "probePath": "",
+          "probePath": "/w92/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
           "expect": "any",
           "critical": true
         },
@@ -41,45 +42,73 @@
           "critical": true
         },
         {
-          "id": "douban_search",
-          "label": "豆瓣微信搜索",
-          "primary": "https://m.douban.com/rexxar/api/v2/search/weixin",
+          "id": "douban_search_v2",
+          "label": "豆瓣移动搜索主线",
+          "primary": "https://m.douban.com/rexxar/api/v2/search",
           "backups": [
-            "https://movie.douban.com/j/subject_suggest",
-            "https://www.douban.com/j/search_suggest"
+            "https://www.douban.com/j/search_suggest",
+            "https://m.douban.com/search/"
           ],
-          "probePath": "?q=%E6%B2%99%E4%B8%98",
+          "probePath": "?q=%E6%B2%99%E4%B8%98&type=movie",
           "headers": {
-            "Referer": "https://servicewechat.com/wx2f9b06c1de1ccfca/91/page-frame.html"
+            "Referer": "https://m.douban.com/search/"
           },
           "backupHeaders": {
-            "https://movie.douban.com/j/subject_suggest": {
-              "Referer": "https://movie.douban.com/"
-            },
             "https://www.douban.com/j/search_suggest": {
-              "Referer": "https://www.douban.com/"
+              "Referer": "https://www.douban.com/",
+              "Origin": "https://www.douban.com"
+            },
+            "https://m.douban.com/search/": {
+              "Referer": "https://m.douban.com/"
             }
+          },
+          "backupProbePaths": {
+            "https://www.douban.com/j/search_suggest": "?q=%E6%B2%99%E4%B8%98",
+            "https://m.douban.com/search/": "?query=%E6%B2%99%E4%B8%98&type=movie"
+          },
+          "backupExpects": {
+            "https://www.douban.com/j/search_suggest": "json",
+            "https://m.douban.com/search/": "html"
           },
           "expect": "json",
           "critical": true
         },
         {
-          "id": "douban_movie_suggest",
-          "label": "豆瓣影视联想",
-          "primary": "https://movie.douban.com/j/subject_suggest",
+          "id": "douban_web_suggest",
+          "label": "豆瓣网页联想备线",
+          "primary": "https://www.douban.com/j/search_suggest",
           "backups": [
-            "https://www.douban.com/j/search_suggest"
+            "https://m.douban.com/search/"
           ],
           "probePath": "?q=%E6%B2%99%E4%B8%98",
           "headers": {
-            "Referer": "https://movie.douban.com/"
+            "Referer": "https://www.douban.com/",
+            "Origin": "https://www.douban.com"
           },
           "backupHeaders": {
-            "https://www.douban.com/j/search_suggest": {
-              "Referer": "https://www.douban.com/"
+            "https://m.douban.com/search/": {
+              "Referer": "https://m.douban.com/"
             }
           },
+          "backupProbePaths": {
+            "https://m.douban.com/search/": "?query=%E6%B2%99%E4%B8%98&type=movie"
+          },
+          "backupExpects": {
+            "https://m.douban.com/search/": "html"
+          },
           "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "douban_mobile_search",
+          "label": "豆瓣移动网页兜底",
+          "primary": "https://m.douban.com/search/",
+          "backups": [],
+          "probePath": "?query=%E6%B2%99%E4%B8%98&type=movie",
+          "headers": {
+            "Referer": "https://m.douban.com/"
+          },
+          "expect": "html",
           "critical": true
         },
         {

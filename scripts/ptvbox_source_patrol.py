@@ -104,6 +104,8 @@ def probe_url(
                     msg_low = str(parsed.get("msg") or "").strip().lower()
                     if (isinstance(api_code, int) and api_code in (-412, -403, -400, 103, 112, 429)) or msg_low in ("need_login", "invalid_request", "rate_limit_exceeded"):
                         return False, f"HTTP {code} api-code-{api_code or msg_low}", ms
+                    if "cards" in parsed and isinstance(parsed.get("cards"), list) and len(parsed["cards"]) == 0:
+                        return False, f"HTTP {code} empty-cards", ms
                 elif expect == "json" and isinstance(parsed, list) and len(parsed) == 0:
                     return False, f"HTTP {code} empty-json-list", ms
             elif expect == "m3u":
@@ -163,15 +165,18 @@ def probe_entry(entry: dict[str, Any], domain_feed: dict[str, str], skip_network
             "failCategory": "",
         }
 
-    def full_url(base: str) -> str:
-        if not probe_path:
+    def full_url(base: str, override_path: str | None = None) -> str:
+        p = probe_path if override_path is None else override_path.strip()
+        if not p:
             return base
-        if probe_path.startswith("?"):
-            return base.rstrip("/") + probe_path
-        return base.rstrip("/") + "/" + probe_path.lstrip("/")
+        if p.startswith("?"):
+            return base.rstrip("/") + p
+        return base.rstrip("/") + "/" + p.lstrip("/")
 
     primary_headers = entry.get("headers") if isinstance(entry.get("headers"), dict) else None
     backup_headers_map = entry.get("backupHeaders") if isinstance(entry.get("backupHeaders"), dict) else {}
+    backup_paths_map = entry.get("backupProbePaths") if isinstance(entry.get("backupProbePaths"), dict) else {}
+    backup_expects_map = entry.get("backupExpects") if isinstance(entry.get("backupExpects"), dict) else {}
 
     ok, detail, ms = probe_url(full_url(primary), expect, timeout=timeout, extra_headers=primary_headers)
     if ok:
@@ -187,7 +192,9 @@ def probe_entry(entry: dict[str, Any], domain_feed: dict[str, str], skip_network
 
     for b in backups:
         b_headers = backup_headers_map.get(b) if isinstance(backup_headers_map.get(b), dict) else None
-        bok, bdetail, bms = probe_url(full_url(b), expect, timeout=timeout, extra_headers=b_headers)
+        b_path = backup_paths_map.get(b) if isinstance(backup_paths_map.get(b), str) else None
+        b_expect = str(backup_expects_map.get(b) or expect).strip()
+        bok, bdetail, bms = probe_url(full_url(b, b_path), b_expect, timeout=timeout, extra_headers=b_headers)
         if bok:
             return {
                 **entry,
@@ -493,12 +500,14 @@ def main() -> int:
     rev_hash = hashlib.sha256(
         json.dumps(manifest_core["domains"], ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     ).hexdigest()
+    seasonal_overrides = reg.get("seasonalOverrides") if isinstance(reg.get("seasonalOverrides"), list) else []
     manifest = {
         "schema": manifest_core["schema"],
         "version": manifest_core["version"],
         "revision": rev_hash,
         "generatedAt": manifest_core["generatedAt"],
         "minClient": manifest_core["minClient"],
+        "seasonalOverrides": seasonal_overrides,
         "domains": manifest_core["domains"],
     }
 
