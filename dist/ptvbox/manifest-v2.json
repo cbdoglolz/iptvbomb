@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "99d98be532b7ead624ef61cc3f92c87a3453f49c6088ccdfff1a14286911c2b8",
-  "generatedAt": "2026-12-30T07:29:49Z",
+  "revision": "20b5e17757afd0287aed3a4fe9eda9ec00d2e79474ed89294a89b2b7a95143d0",
+  "generatedAt": "2026-12-31T07:18:05Z",
   "minClient": "1.2.0",
   "domains": [
     {
@@ -33,8 +33,31 @@
           "primary": "https://m.douban.com/rexxar/api/v2",
           "activeUrl": "https://m.douban.com/rexxar/api/v2",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 400"
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "douban_search",
+          "label": "豆瓣微信搜索",
+          "primary": "https://m.douban.com/rexxar/api/v2/search/weixin",
+          "activeUrl": "https://m.douban.com/rexxar/api/v2/search/weixin",
+          "backups": [
+            "https://movie.douban.com/j/subject_suggest",
+            "https://www.douban.com/j/search_suggest"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
+        },
+        {
+          "id": "douban_movie_suggest",
+          "label": "豆瓣影视联想",
+          "primary": "https://movie.douban.com/j/subject_suggest",
+          "activeUrl": "https://movie.douban.com/j/subject_suggest",
+          "backups": [
+            "https://www.douban.com/j/search_suggest"
+          ],
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "imdb_suggest",
@@ -129,8 +152,8 @@
           "primary": "https://www.baimaodm.com/",
           "activeUrl": "https://www.baimaodm.com/",
           "backups": [],
-          "status": "red",
-          "detail": "ERR URLError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_dalvdm",
@@ -500,8 +523,8 @@
           "backups": [
             "https://api.dandanplay.net/api/v2"
           ],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR TimeoutError"
         },
         {
           "id": "dandanplay_relay",
