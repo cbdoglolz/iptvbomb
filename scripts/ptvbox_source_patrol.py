@@ -57,12 +57,21 @@ def classify_failure(detail: str) -> str:
     return "other"
 
 
-def probe_url(url: str, expect: str, timeout: float = 10.0) -> tuple[bool, str, int]:
+def probe_url(
+    url: str,
+    expect: str,
+    timeout: float = 10.0,
+    extra_headers: dict[str, str] | None = None,
+) -> tuple[bool, str, int]:
     t0 = time.perf_counter()
     if not url.startswith("https://"):
         return False, "non-https", 0
     ctx = ssl.create_default_context()
     headers = {"User-Agent": USER_AGENT, "Accept": "*/*"}
+    if isinstance(extra_headers, dict):
+        for hk, hv in extra_headers.items():
+            if isinstance(hk, str) and isinstance(hv, str) and "\r" not in hv and "\n" not in hv:
+                headers[hk] = hv
     data = None
     if expect == "graphql":
         headers["Content-Type"] = "application/json"
@@ -92,8 +101,11 @@ def probe_url(url: str, expect: str, timeout: float = 10.0) -> tuple[bool, str, 
                         tag = err_code if err_code not in (None, 0) else "false"
                         return False, f"HTTP {code} api-error-{tag}", ms
                     api_code = parsed.get("code")
-                    if isinstance(api_code, int) and api_code in (-412, -403, -400, 429):
-                        return False, f"HTTP {code} api-code-{api_code}", ms
+                    msg_low = str(parsed.get("msg") or "").strip().lower()
+                    if (isinstance(api_code, int) and api_code in (-412, -403, -400, 103, 112, 429)) or msg_low in ("need_login", "invalid_request", "rate_limit_exceeded"):
+                        return False, f"HTTP {code} api-code-{api_code or msg_low}", ms
+                elif expect == "json" and isinstance(parsed, list) and len(parsed) == 0:
+                    return False, f"HTTP {code} empty-json-list", ms
             elif expect == "m3u":
                 if "#EXTM3U" not in body and "#EXTINF" not in body:
                     return False, f"HTTP {code} non-m3u", ms
@@ -158,7 +170,10 @@ def probe_entry(entry: dict[str, Any], domain_feed: dict[str, str], skip_network
             return base.rstrip("/") + probe_path
         return base.rstrip("/") + "/" + probe_path.lstrip("/")
 
-    ok, detail, ms = probe_url(full_url(primary), expect, timeout=timeout)
+    primary_headers = entry.get("headers") if isinstance(entry.get("headers"), dict) else None
+    backup_headers_map = entry.get("backupHeaders") if isinstance(entry.get("backupHeaders"), dict) else {}
+
+    ok, detail, ms = probe_url(full_url(primary), expect, timeout=timeout, extra_headers=primary_headers)
     if ok:
         return {
             **entry,
@@ -171,7 +186,8 @@ def probe_entry(entry: dict[str, Any], domain_feed: dict[str, str], skip_network
         }
 
     for b in backups:
-        bok, bdetail, bms = probe_url(full_url(b), expect, timeout=timeout)
+        b_headers = backup_headers_map.get(b) if isinstance(backup_headers_map.get(b), dict) else None
+        bok, bdetail, bms = probe_url(full_url(b), expect, timeout=timeout, extra_headers=b_headers)
         if bok:
             return {
                 **entry,
@@ -249,6 +265,29 @@ def build_wecom_summary(report: dict[str, Any], signed: bool) -> str:
         lines.append(f"网络通断率：{reach_pct:.1f}%｜平均响应 {avg_ms}ms")
 
     lines.append(f"热切清单：{'RSA-2048 已签发并刷新缓存' if signed else '未配置私钥（仅生成报告）'}（版本 {rev_short}）")
+
+    crit_red = report.get("criticalRed") or []
+    if isinstance(crit_red, list) and crit_red:
+        lines.append("")
+        lines.append(f"【⚠ 关键源异常告警（共 {len(crit_red)} 项）】")
+        for item in crit_red[:8]:
+            lines.append(f"• {item}")
+        if len(crit_red) > 8:
+            lines.append(f"• 其余 {len(crit_red) - 8} 项请查看巡检报告")
+
+    per_entry_map = report.get("perEntry") if isinstance(report.get("perEntry"), dict) else {}
+    promoted_yellow = [
+        f"{v.get('label', k)}（{v.get('detail', '已切备')}）"
+        for k, v in per_entry_map.items()
+        if isinstance(v, dict) and v.get("status") == "yellow"
+    ]
+    if promoted_yellow:
+        lines.append("")
+        lines.append(f"【已自动切换备用线路（共 {len(promoted_yellow)} 项）】")
+        for item in promoted_yellow[:8]:
+            lines.append(f"• {item}")
+        if len(promoted_yellow) > 8:
+            lines.append(f"• 其余 {len(promoted_yellow) - 8} 项请查看巡检报告")
 
     if diff and diff.get("hasPrevious"):
         newly_broken = diff.get("newlyBroken", [])

@@ -33,6 +33,52 @@
           "primary": "https://m.douban.com/rexxar/api/v2",
           "backups": [],
           "probePath": "/subject_collection/movie_showing/items?start=0&count=1",
+          "headers": {
+            "Referer": "https://movie.douban.com/",
+            "Origin": "https://movie.douban.com"
+          },
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "douban_search",
+          "label": "豆瓣微信搜索",
+          "primary": "https://m.douban.com/rexxar/api/v2/search/weixin",
+          "backups": [
+            "https://movie.douban.com/j/subject_suggest",
+            "https://www.douban.com/j/search_suggest"
+          ],
+          "probePath": "?q=%E6%B2%99%E4%B8%98",
+          "headers": {
+            "Referer": "https://servicewechat.com/wx2f9b06c1de1ccfca/91/page-frame.html"
+          },
+          "backupHeaders": {
+            "https://movie.douban.com/j/subject_suggest": {
+              "Referer": "https://movie.douban.com/"
+            },
+            "https://www.douban.com/j/search_suggest": {
+              "Referer": "https://www.douban.com/"
+            }
+          },
+          "expect": "json",
+          "critical": true
+        },
+        {
+          "id": "douban_movie_suggest",
+          "label": "豆瓣影视联想",
+          "primary": "https://movie.douban.com/j/subject_suggest",
+          "backups": [
+            "https://www.douban.com/j/search_suggest"
+          ],
+          "probePath": "?q=%E6%B2%99%E4%B8%98",
+          "headers": {
+            "Referer": "https://movie.douban.com/"
+          },
+          "backupHeaders": {
+            "https://www.douban.com/j/search_suggest": {
+              "Referer": "https://www.douban.com/"
+            }
+          },
           "expect": "json",
           "critical": true
         },
