@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "4406683df299a65b11f56c534a8e09afd35ace72e883467db094b7042c858e25",
-  "generatedAt": "2026-12-31T09:53:23Z",
+  "revision": "8af2403c606cd6c745d6dfc6408043de7aae9896eb43820ed0fa65b3017a5a87",
+  "generatedAt": "2027-01-01T07:47:06Z",
   "minClient": "1.2.0",
   "seasonalOverrides": [],
   "domains": [
@@ -135,8 +135,8 @@
           "primary": "https://www.agedm.io/",
           "activeUrl": "https://www.agedm.io/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_akianime",
@@ -154,7 +154,7 @@
           "activeUrl": "https://anime7.top/",
           "backups": [],
           "status": "red",
-          "detail": "HTTP 500"
+          "detail": "HTTP 200 CF-Challenge"
         },
         {
           "id": "kazumi_baimao",
@@ -270,8 +270,8 @@
           "primary": "https://www.sorani.net/",
           "activeUrl": "https://www.sorani.net/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "kazumi_tvtfun",
@@ -288,8 +288,8 @@
           "primary": "https://www.vdm5.com/",
           "activeUrl": "https://www.vdm5.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         },
         {
           "id": "kazumi_xfdm",
@@ -324,8 +324,8 @@
           "primary": "https://cn.xgcartoon.com/",
           "activeUrl": "https://cn.xgcartoon.com/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 502"
         },
         {
           "id": "kazumi_yishijie",
@@ -348,8 +348,8 @@
           "primary": "https://hdhub.thevolecitor.qzz.io",
           "activeUrl": "https://hdhub.thevolecitor.qzz.io",
           "backups": [],
-          "status": "red",
-          "detail": "ERR TimeoutError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "4khdhub_direct",
