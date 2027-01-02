@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "version": 1,
-  "revision": "8af2403c606cd6c745d6dfc6408043de7aae9896eb43820ed0fa65b3017a5a87",
-  "generatedAt": "2027-01-01T07:47:06Z",
+  "revision": "39149af84d20368800ab80488fbc6cdbc4e4d86cb18fa19944058f86104c88fa",
+  "generatedAt": "2027-01-02T07:25:33Z",
   "minClient": "1.2.0",
   "seasonalOverrides": [],
   "domains": [
@@ -34,8 +34,8 @@
           "primary": "https://m.douban.com/rexxar/api/v2",
           "activeUrl": "https://m.douban.com/rexxar/api/v2",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "douban_search_v2",
@@ -46,8 +46,8 @@
             "https://www.douban.com/j/search_suggest",
             "https://m.douban.com/search/"
           ],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "douban_web_suggest",
@@ -57,8 +57,8 @@
           "backups": [
             "https://m.douban.com/search/"
           ],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "douban_mobile_search",
@@ -66,8 +66,8 @@
           "primary": "https://m.douban.com/search/",
           "activeUrl": "https://m.douban.com/search/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "imdb_suggest",
@@ -135,8 +135,8 @@
           "primary": "https://www.agedm.io/",
           "activeUrl": "https://www.agedm.io/",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         },
         {
           "id": "kazumi_akianime",
@@ -270,8 +270,8 @@
           "primary": "https://www.sorani.net/",
           "activeUrl": "https://www.sorani.net/",
           "backups": [],
-          "status": "red",
-          "detail": "ERR URLError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_tvtfun",
@@ -288,8 +288,8 @@
           "primary": "https://www.vdm5.com/",
           "activeUrl": "https://www.vdm5.com/",
           "backups": [],
-          "status": "red",
-          "detail": "HTTP 403"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "kazumi_xfdm",
@@ -445,8 +445,8 @@
           "primary": "https://bifen4m.qiumibao.com",
           "activeUrl": "https://bifen4m.qiumibao.com",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         },
         {
           "id": "openfootball",
@@ -483,8 +483,8 @@
           "primary": "https://slamdunk.sports.sina.com.cn",
           "activeUrl": "https://slamdunk.sports.sina.com.cn",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "ERR URLError"
         }
       ]
     },
@@ -533,8 +533,8 @@
           "backups": [
             "https://api.dandanplay.net/api/v2"
           ],
-          "status": "red",
-          "detail": "ERR TimeoutError"
+          "status": "green",
+          "detail": "HTTP 200"
         },
         {
           "id": "dandanplay_relay",
@@ -606,8 +606,8 @@
           "primary": "https://api.theintrodb.org",
           "activeUrl": "https://api.theintrodb.org",
           "backups": [],
-          "status": "green",
-          "detail": "HTTP 200"
+          "status": "red",
+          "detail": "HTTP 403"
         }
       ]
     }
